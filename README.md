@@ -161,3 +161,7 @@ Start review with the [catalog](test/catalog.test.mjs), [pipeline](test/pipeline
 and [I/O/player](test/io-player.test.mjs) tests.
 See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) and
 [CHANGELOG.md](CHANGELOG.md) for project policies.
+
+## Documentation
+
+- [Architecture (arc42, diagrams, decision records)](docs/architecture/README.md)
